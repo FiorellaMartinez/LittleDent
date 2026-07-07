@@ -1,0 +1,88 @@
+<div class="expediente">
+
+  <h1 class="titulo">HISTORIA CLÍNICA MÉDICA</h1>
+
+  <!-- ================= FICHA DE IDENTIFICACIÓN ================= -->
+  <div class="seccion">
+    <h2>FICHA DE IDENTIFICACIÓN</h2>
+
+    <table>
+      <tr>
+        <td>Nombre</td>
+        <td><input [(ngModel)]="historia.pacienteNombre"></td>
+
+        <td>Edad</td>
+        <td><input type="number" [(ngModel)]="historia.edad"></td>
+      </tr>
+
+      <tr>
+        <td>Fecha Nacimiento</td>
+        <td><input type="date" [(ngModel)]="historia.fechaNacimiento"></td>
+
+        <td>Estado Civil</td>
+        <td><input [(ngModel)]="historia.estadoCivil"></td>
+      </tr>
+
+      <tr>
+        <td>Religión</td>
+        <td><input [(ngModel)]="historia.religion"></td>
+
+        <td>Ocupación</td>
+        <td><input [(ngModel)]="historia.ocupacion"></td>
+      </tr>
+
+      <tr>
+        <td>Dirección</td>
+        <td colspan="3"><input [(ngModel)]="historia.direccion"></td>
+      </tr>
+
+      <tr>
+        <td>Teléfono</td>
+        <td><input [(ngModel)]="historia.telefono"></td>
+
+        <td>Fecha de valoración</td>
+        <td><input type="date" [(ngModel)]="historia.fechaRegistro"></td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- ================= ANTECEDENTES ================= -->
+  <div class="seccion">
+    <h2>ANTECEDENTES</h2>
+
+    <table>
+      <tr>
+        <td>Diabetes</td>
+        <td><input type="checkbox" [(ngModel)]="historia.diabetes"></td>
+
+        <td>Hipertensión</td>
+        <td><input type="checkbox" [(ngModel)]="historia.hipertension"></td>
+      </tr>
+
+      <tr>
+        <td>Cáncer</td>
+        <td><input type="checkbox" [(ngModel)]="historia.cancer"></td>
+
+        <td>Alergias</td>
+        <td><input [(ngModel)]="historia.alergias"></td>
+      </tr>
+
+      <tr>
+        <td>Cirugías</td>
+        <td colspan="3"><input [(ngModel)]="historia.cirugias"></td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- ================= OBSERVACIONES ================= -->
+  <div class="seccion">
+    <h2>OBSERVACIONES</h2>
+    <textarea rows="5" [(ngModel)]="historia.observaciones"></textarea>
+  </div>
+
+  <!-- ================= BOTONES ================= -->
+  <div class="acciones">
+    <button (click)="guardar()">Guardar Historia</button>
+  </div>
+
+</div>
